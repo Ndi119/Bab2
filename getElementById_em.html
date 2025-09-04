@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+</head>
+<body>
+    <h2><i>Kalkulator</i></h2>
+    <form>
+        <label for="nilai1">Nilai 1:</label>
+        <input type="number" id="nilai1"><br><br>
+
+        <label for="nilai2">Nilai 2:</label>
+        <input type="number" id="nilai2"><br><br>
+        
+        <label for="operasi">Pilih Operasi:</label>
+        <select id="operasi">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select><br><br>
+
+        <button type="button" onclick="hitung()">Proses</button>
+    </form>
+
+    <h3>Hasil: <span id="hasil"></span></h3>
+
+    <script>
+        function hitung() {
+            let n1 = parseFloat(document.getElementById("nilai1").value);
+            let n2 = parseFloat(document.getElementById("nilai2").value);
+            let op = document.getElementById("operasi").value;
+            let hasil;
+
+            if (op == "+") {
+                hasil = n1 + n2;
+            } else if (op == "-") {
+                hasil = n1 - n2;
+            } else if (op == "*") {
+                hasil = n1 * n2;
+            } else if (op == "/") {
+                hasil = n1 / n2;
+            }
+
+            document.getElementById("hasil").textContent = hasil;
+        }
+    </script>
+</body>
+</html>

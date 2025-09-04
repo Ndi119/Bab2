@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profill</title>
+</head>
+<body>
+    <script>
+        class Laptop {
+            constructor (milik, merek) {
+                this.milik = milik;
+                this.merek = merek;
+            }
+            hidupkanLaptop(){
+                return `Hidupkan laptop ${this.merek} milik ${this.milik}`;
+            }
+        }
+
+        let LaptopRudi = new Laptop("Memet", "Valen");
+        console.log(LaptopRudi.merek);
+        console.log(LaptopRudi.milik);
+        console.log(LaptopRudi.hidupkanLaptop());
+
+        LaptopRudi = {
+            milik: "Memet",
+            merek: "Valen",
+            foo () { return this },
+            bar: () => this
+        }
+        console.log(LaptopRudi.foo());
+        console.log(LaptopRudi.bar());
+    </script>
+</body>
+</html>

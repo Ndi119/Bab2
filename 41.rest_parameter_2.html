@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function tambah(...args) {
+  let total = 0;
+
+  for (let angka of args) {
+    total += angka;
+  }
+
+  return total;
+}
+
+console.log(tambah(1, 2, 3));
+console.log(tambah(3, 5, 7, 9));
+console.log(tambah(5, 10, 15, 20, 25, 30));
+
+    </script>
+</body>
+</html>
